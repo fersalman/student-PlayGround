@@ -12,7 +12,21 @@ class StudentDataRepository(
     private val apiRemoteDataSource: StudentApiRemoteDataSource
 ) : StudentRepository {
 
-    override fun save(student: Student) {
-        memLocalDataSource.save(student)
+    override fun saveStudent(student: Student) {
+        memLocalDataSource.saveStudent(student)
     }
+
+    override fun getStudents(): List<Student> {
+        return memLocalDataSource.getStudents()
+    }
+
+    override fun deleteStudent(exp: String) {
+        memLocalDataSource.deleteStudent(exp)
+    }
+
+    override fun updateStudent(student: Student) {
+        memLocalDataSource.saveStudent(student)
+    }
+
+
 }

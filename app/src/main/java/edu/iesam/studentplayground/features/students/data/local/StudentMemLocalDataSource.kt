@@ -6,7 +6,21 @@ class StudentMemLocalDataSource {
 
     private val dataSource : MutableMap<String, Student> = mutableMapOf()
 
-    fun save(student: Student) {
+    fun saveStudent(student: Student) {
         dataSource.put(student.exp, student)
+    }
+
+    fun getStudents(): List<Student> {
+        return dataSource.values.toList()
+    }
+
+    fun deleteStudent(exp: String) {
+        dataSource.remove(exp)
+
+    }
+
+    fun updateStudent(student: Student) {
+        dataSource.put(student.exp, student)
+
     }
 }

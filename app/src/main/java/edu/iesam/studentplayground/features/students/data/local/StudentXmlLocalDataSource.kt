@@ -4,7 +4,16 @@ import edu.iesam.studentplayground.features.students.domain.Student
 
 class StudentXmlLocalDataSource {
 
-    fun save(student: Student) {
-        TODO("Not yet implemented")
+    fun saveStudent(student: Student) {
+    }
+
+    fun getStudents(): List<Student> {
+        return listOf()
+    }
+
+    fun deleteStudent(exp: String) {
+    }
+
+    fun updateStudent(student: Student) {
     }
 }
